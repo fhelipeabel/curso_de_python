@@ -5,6 +5,7 @@
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/exercicios" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/exercicios/ex111/utilidadescev" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/exercicios/ex112/utilidadescev" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
     </content>
     <orderEntry type="inheritedJdk" />
