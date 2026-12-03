@@ -1,10 +1,9 @@
 def leiadinheiro(txt):
-    ok = False
-    while True:
+    valido = False
+    while not valido:
         resp = input(txt).strip().replace(",", ".")
-        if resp.replace(",", "").replace(".", "").isnumeric():
-            return float(resp)
-            break
+        if resp.isalpha():
+            print(f"\033[0;31mERRO! '{resp}' é um preço inválido.\033[m")
         else:
-            print(f"\033[31mERRO! '{resp}' é um preço inválido.\033[m")
-b
+            valido = True
+            return float(resp)
