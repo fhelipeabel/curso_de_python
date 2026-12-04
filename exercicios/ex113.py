@@ -1,17 +1,28 @@
-def leiaInt(msg):
-    ok = False
+def leiaint(msg):
     while True:
-        resp = str(input(msg))
-        if resp.isnumeric():
-            return int(resp)
-            ok = True
-        else:
+        try:
+            resp = int(input(msg))
+        except (ValueError, TypeError):
             print("\33[31mERRO! Digite um número inteiro válido.\33[m")
+        except (KeyboardInterrupt):
+            print("\33[31mUsuário preferiu não digitar esse número.\33[m")
+        else:
+            return resp
 
-        if ok:
-            break
+
+def leiareal(msg):
+    while True:
+        try:
+            resp = float(input(msg))
+        except ValueError, TypeError:
+            print("\33[31mERRO! Digite um número real válido.\33[m")
+        except (KeyboardInterrupt):
+            print("\33[31mUsuário preferiu não digitar esse número.\33[m")
+        else:
+            return resp
 
 
 # Programa Principal
-n = leiaInt("Digite um número: ")
-print(f"Você acabou de digitar o número {n}")
+num_inteiro = leiaint("Digite um inteiro: ")
+num_real = leiareal("Digite um real: ")
+print(f"O valor inteiro digitado foi {num_inteiro} e o real foi {num_real}")
