@@ -2,8 +2,10 @@ def leiaint(msg):
     while True:
         try:
             resp = int(input(msg))
-        except:
+        except (ValueError, TypeError):
             print("\33[31mERRO! Digite um número inteiro válido.\33[m")
+        except (KeyboardInterrupt):
+            print("\33[31mUsuário preferiu não digitar esse número.\33[m")
         else:
             return resp
 
@@ -12,8 +14,10 @@ def leiareal(msg):
     while True:
         try:
             resp = float(input(msg))
-        except:
+        except ValueError, TypeError:
             print("\33[31mERRO! Digite um número real válido.\33[m")
+        except (KeyboardInterrupt):
+            print("\33[31mUsuário preferiu não digitar esse número.\33[m")
         else:
             return resp
 
